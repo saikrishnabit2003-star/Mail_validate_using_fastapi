@@ -1,0 +1,10 @@
+# Temporary validation data
+storage/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
